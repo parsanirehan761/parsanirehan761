@@ -1,115 +1,168 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · parsanirehan761</sub></p>
-<h1>Parsani Rehan</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Software Developer</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Ahmedabad</sub></p>
-<p><a href="https://github.com/parsanirehan761">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/229764159?u=e5e6da462884a29bed150fa28af1e418f01ec933&amp;v=4" width="180" alt="Parsani Rehan GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>10 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>33 contributions · 11 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Software Developer</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>33</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
+ <!-- Animated Header -->
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Parsani Rehan GitHub proof metrics" />
-</picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7D0A0A,100:DAA520&height=220&section=header&text=Parsani%20Rehan&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20Frontend%20%7C%20Full%20Stack&descAlignY=58&descSize=18" width="100%" />
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&repos=parsanirehan761%2FNestoraPG%2Cparsanirehan761%2FIntro%2Cparsanirehan761%2Fnotesapp%2Cparsanirehan761%2FDilshaMap&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&repos=parsanirehan761%2FNestoraPG%2Cparsanirehan761%2FIntro%2Cparsanirehan761%2Fnotesapp%2Cparsanirehan761%2FDilshaMap&v=recruiter-projects-1&mode=dark" width="100%" alt="Parsani Rehan selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/parsanirehan761/NestoraPG">NestoraPG</a></h3>
-<p>A selected public project.</p>
-<p><sub>JavaScript · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/parsanirehan761/NestoraPG">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/parsanirehan761/Intro">Intro</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/parsanirehan761/notesapp">notesapp</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/parsanirehan761/DilshaMap">DilshaMap</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Parsani Rehan technology stack" />
-</picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=DAA520&center=true&vCenter=true&width=650&lines=Frontend+Developer;Full+Stack+Engineer+in+Progress;Building+Modern+Web+Applications;Learning+DSA+%26+Software+Engineering;Turning+Ideas+Into+Digital+Products" alt="Typing animation" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>41% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>26% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>22% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>PLpgSQL</strong><br /><sub>5% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=parsanirehan761&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229764159%3Fu%3De5e6da462884a29bed150fa28af1e418f01ec933%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Parsani Rehan contribution activity" />
-</picture>
+  <img src="https://komarev.com/ghpvc/?username=parsanirehan761&label=PROFILE+VIEWS&color=7D0A0A&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/parsanirehan761?label=FOLLOWERS&style=for-the-badge&color=DAA520" />
 </p>
 
-<hr />
+---
 
-<table width="100%">
+## 👨‍💻 About Me
+
+<table>
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/parsanirehan761">GitHub</a></td>
+<td width="65%" valign="top">
+
+### Parsani Rehan
+**Software Developer | Frontend & Full-Stack Engineer**
+
+- 🌍 Based in Ahmedabad, India.
+- 💻 Interested in frontend and full-stack development.
+- 🚀 Building practical projects and learning by doing.
+- 🧠 Exploring Data Structures & Algorithms.
+- 🎯 Working towards becoming a professional Software Engineer.
+- 🤝 Open to collaboration and meaningful projects.
+
+**Building, learning, improving — one project at a time.**
+
+</td>
+<td width="35%" align="center">
+  <img src="https://avatars.githubusercontent.com/u/229764159?v=4" width="180" style="border-radius:50%;" alt="Rehan's GitHub avatar"/>
+</td>
 </tr>
 </table>
 
-<p align="center"><sub>Parsani Rehan · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+---
+
+## ⚡ Developer Overview
+
+| Category | Details |
+|---|---|
+| Role | Software Developer |
+| Focus | Frontend / Full Stack |
+| Languages | JavaScript, HTML, CSS |
+| Currently Exploring | TypeScript, React, Java |
+| Location | Ahmedabad, India |
+| GitHub | [@parsanirehan761](https://github.com/parsanirehan761) |
+
+---
+
+## 🛠️ Technical Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,java,python,php,mysql,mongodb,git,github,vscode&theme=dark" />
+</p>
+
+### Technology Focus
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-Development-7D0A0A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Backend-Learning-DAA520?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-DSA-161B22?style=for-the-badge"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏡 [NestoraPG](https://github.com/parsanirehan761/NestoraPG)
+
+A PG accommodation booking project.
+
+**Repository:** [Explore NestoraPG](https://github.com/parsanirehan761/NestoraPG)
+
+</td>
+<td width="50%" valign="top">
+
+### 🗺️ [DilshaMap](https://github.com/parsanirehan761/DilshaMap)
+
+A web development project.
+
+**Repository:** [Explore DilshaMap](https://github.com/parsanirehan761/DilshaMap)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📝 [Notes App](https://github.com/parsanirehan761/notesapp)
+
+A notes application project.
+
+**Repository:** [Explore Notes App](https://github.com/parsanirehan761/notesapp)
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 [Intro](https://github.com/parsanirehan761/Intro)
+
+A public development repository.
+
+**Repository:** [Explore Intro](https://github.com/parsanirehan761/Intro)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=parsanirehan761&show_icons=true&theme=github_dark&hide_border=true&title_color=DAA520&icon_color=DAA520" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parsanirehan761&layout=compact&theme=github_dark&hide_border=true&title_color=DAA520" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=parsanirehan761&theme=github-dark-blue&hide_border=true&ring=DAA520&fire=DAA520&currStreakLabel=DAA520" width="80%" />
+</p>
+
+---
+
+## 🐍 Contribution Animation
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/parsanirehan761/parsanirehan761/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
+</p>
+
+---
+
+## 🎯 Current Focus
+
+- Building responsive React applications.
+- Improving JavaScript and TypeScript skills.
+- Practicing Data Structures & Algorithms.
+- Learning backend development.
+- Creating real-world portfolio projects.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/parsanirehan761">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>💡 Learn. Build. Improve. Repeat.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:DAA520,50:7D0A0A,100:0D1117&height=120&section=footer" width="100%"/>
+</p>
